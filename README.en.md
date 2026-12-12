@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · What's the wait worth?
 
-[![Astra](guia/assets/banner-en.jpg)](https://inematds.github.io/astra63-persistencia/guia/en/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-persistencia/guia/en/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://inematds.github.io/astra63-persistencia/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://inematds.github.io/astra63-persistencia/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://linnoff88-dev.github.io/arckhe-astra63-persistencia/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://linnoff88-dev.github.io/arckhe-astra63-persistencia/kit/)
 
 Compare the accuracy gain with the reported runtime. Try a deadline that makes sense for your workflow.
 

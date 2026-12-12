@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · Quanto vale esperar?
 
-[![Astra](guia/assets/banner.jpg)](https://inematds.github.io/astra63-persistencia/guia/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-persistencia/guia/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guia](https://inematds.github.io/astra63-persistencia/guia/) · [Construir do zero](PLAYBOOK.md) · [Abrir o kit em português](https://inematds.github.io/astra63-persistencia/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guia](https://linnoff88-dev.github.io/arckhe-astra63-persistencia/guia/) · [Construir do zero](PLAYBOOK.md) · [Abrir o kit em português](https://linnoff88-dev.github.io/arckhe-astra63-persistencia/kit/)
 
 Compare o ganho de acerto com o tempo relatado. Experimente um prazo que faça sentido na sua rotina.
 
